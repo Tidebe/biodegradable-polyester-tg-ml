@@ -1,0 +1,9 @@
+Scheme,Model,RMSE,R2,MAE,RMSE pooled,R2 pooled
+Random 5-fold,Mean baseline,38.29 ± 5.32,-0.059 ± 0.081,27.43 ± 2.23,38.66,-0.013
+Random 5-fold,Random Forest,27.41 ± 6.88,0.457 ± 0.195,18.92 ± 3.87,28.18,0.462
+Random 5-fold,XGBoost,29.19 ± 6.71,0.365 ± 0.241,20.02 ± 4.03,29.83,0.397
+Random 5-fold,MLP,27.16 ± 5.36,0.433 ± 0.210,18.86 ± 3.02,27.60,0.484
+Grouped 5-fold,Mean baseline,41.18 ± 10.82,-0.558 ± 0.642,29.90 ± 5.37,41.73,-0.180
+Grouped 5-fold,Random Forest,32.42 ± 12.51,0.102 ± 0.287,25.38 ± 7.50,33.10,0.257
+Grouped 5-fold,XGBoost,31.24 ± 13.40,0.167 ± 0.309,24.28 ± 9.12,31.91,0.310
+Grouped 5-fold,MLP,33.38 ± 9.84,-0.241 ± 1.098,26.64 ± 8.04,36.12,0.116

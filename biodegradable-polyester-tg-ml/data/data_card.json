@@ -1,0 +1,22 @@
+{
+  "source": "PolyMetriX curated Tg dataset (Zenodo, LAMALAB)",
+  "target": "Tg (C)",
+  "oligomer_units": 5,
+  "max_rel_std_filter": 0.15,
+  "row_log": {
+    "start_rows": 7367,
+    "after_dropna": 7367,
+    "after_consistency_filter": 7353,
+    "after_parse_dedup": 7353,
+    "polyester_candidates": 117,
+    "final_rows": 103
+  },
+  "n_rows_final": 103,
+  "n_descriptors_final": 32,
+  "tg_min": -78.59999999999997,
+  "tg_max": 139.60000000000002,
+  "tg_mean": -25.67888349514562,
+  "tg_skew": 1.6495381121884685,
+  "dropped_near_constant": 25,
+  "dropped_correlated": 69
+}
